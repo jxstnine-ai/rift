@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#09090d">
+<title>RIFT — The internet has another side.</title>
+<style>
+:root{--bg:#09090d;--panel:#12111a;--panel2:#191724;--line:#302b3c;--text:#f6f2fc;--muted:#a6a0b2;--accent:#b18cff;--accent2:#f08acb;--mint:#8ce6cf}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 12% 0%,#4e2a7c33,transparent 32%),radial-gradient(ellipse at 90% 20%,#9b377022,transparent 30%),var(--bg);color:var(--text);font:15px/1.5 Inter,system-ui,sans-serif}button,input,textarea,select{font:inherit}button{cursor:pointer}.shell{max-width:1160px;width:calc(100% - 36px);margin:auto}header{height:76px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #ffffff15;position:sticky;top:0;background:#09090deF;backdrop-filter:blur(14px);z-index:5}.brand{font-weight:950;font-size:23px;letter-spacing:.16em;display:flex;align-items:center;gap:12px}.symbol{width:25px;height:25px;border:2px solid var(--accent);border-radius:6px;transform:rotate(45deg);box-shadow:0 0 18px #b18cff66}.nav{display:flex;gap:8px}.nav button,.ghost{background:transparent;border:1px solid transparent;color:#c5bfd0;padding:9px 13px;border-radius:999px}.nav button.active,.nav button:hover,.ghost:hover{background:#211b2d;border-color:#55416c;color:white}.primary{border:0;border-radius:999px;background:linear-gradient(110deg,#a77cf1,#754dc0);color:white;padding:11px 17px;font-weight:750;box-shadow:0 7px 24px #8b5cf633}.primary:hover{filter:brightness(1.12)}main{padding:36px 0 70px}.view{display:none}.view.active{display:block}.eyebrow{font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:#c7a9fa}.hero{display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:center;padding:55px 0 65px}.hero h1{font-size:clamp(48px,7vw,78px);line-height:.98;letter-spacing:-.065em;margin:17px 0}.gradient{background:linear-gradient(100deg,#cbb7ff,#f09bd3 70%,#ffc39d);background-clip:text;color:transparent}.lead{max-width:490px;color:var(--muted);line-height:1.8}.row{display:flex;gap:10px;align-items:center;flex-wrap:wrap}.preview{padding:26px;border:1px solid #665080;border-radius:22px;background:linear-gradient(145deg,#251b35,#111019);box-shadow:0 25px 80px #0008;transform:rotate(2deg)}.preview small{color:#c7a9fa;letter-spacing:.14em}.preview h2{font-size:27px;line-height:1.15}.option{border:1px solid #51465f;padding:11px 13px;border-radius:10px;margin:8px 0;color:#d8d1e3;background:#ffffff05}.section-title{display:flex;justify-content:space-between;align-items:end;margin:22px 0 16px;gap:15px}.section-title h2{margin:5px 0;font-size:29px;letter-spacing:-.04em}.muted{color:var(--muted)}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.card{border:1px solid var(--line);background:linear-gradient(150deg,#191722,#111018);border-radius:17px;padding:18px}.card h3{margin:8px 0}.card p{color:var(--muted);font-size:13px}.tag{font-size:10px;color:#c9afff;border:1px solid #59476f;border-radius:99px;padding:4px 8px;display:inline-block}.dailybox{display:grid;grid-template-columns:1fr 1fr;gap:20px;padding:25px;border:1px solid #55416b;border-radius:20px;background:radial-gradient(ellipse at 90% 0%,#8c5edb2b,transparent 55%),#15121d}.question{font-size:23px;font-weight:800;line-height:1.25;margin:12px 0}.field{width:100%;background:#0e0d14;color:white;border:1px solid #40394d;border-radius:11px;padding:12px;outline:none}.field:focus{border-color:var(--accent)}textarea.field{min-height:90px;resize:vertical}label{display:block;color:#c9c3d2;font-size:12px;margin:13px 0 6px}.formgrid{display:grid;grid-template-columns:1fr 1fr;gap:12px}.creator-layout{display:grid;grid-template-columns:1fr .9fr;gap:20px}.preview-live{position:sticky;top:100px;align-self:start}.rift-preview{border:1px solid #70578d;border-radius:19px;padding:20px;background:linear-gradient(145deg,#2a2040,#111019);min-height:260px;overflow-wrap:anywhere}.rift-preview h2{font-size:25px;line-height:1.2}.rift-preview .sample-answer{border:1px solid #ffffff33;border-radius:9px;padding:10px;margin:8px 0;background:#ffffff0a}.small{font-size:11px}.answer-result{margin-top:12px;padding:10px;border-radius:10px;background:#8ce6cf16;border:1px solid #8ce6cf55;color:#b9f3e2;display:none}.empty{border:1px dashed #494253;border-radius:15px;padding:26px;text-align:center;color:var(--muted)}.rift-item{margin:12px 0}.rift-item .rift-preview{min-height:0}.footer{border-top:1px solid #ffffff17;padding:25px 0;color:#817b8d;font-size:11px;display:flex;justify-content:space-between}.notice{font-size:11px;color:#9992a5;margin-top:10px}
+@media(max-width:760px){.shell{width:calc(100% - 26px)}header{height:auto;min-height:68px;flex-wrap:wrap;padding:12px 0;gap:10px}.brand{font-size:20px}.nav{order:3;width:100%;justify-content:space-between}.nav button{padding:8px 10px;font-size:12px}.hero{grid-template-columns:1fr;padding:36px 0;gap:28px}.hero h1{font-size:54px}.grid{grid-template-columns:1fr}.dailybox,.creator-layout{grid-template-columns:1fr}.preview-live{position:static}.formgrid{grid-template-columns:1fr}.section-title h2{font-size:24px}.footer{flex-direction:column;gap:8px}}
+</style>
+</head>
+<body>
+<div class="shell">
+<header>
+ <div class="brand"><span class="symbol"></span>RIFT</div>
+ <nav class="nav">
+  <button class="active" data-view="home">Home</button><button data-view="daily">Daily RIFT</button><button data-view="explore">Explore</button><button data-view="create">Create</button><button data-view="profile">My Rifts</button>
+ </nav>
+ <button class="primary" onclick="show('create')">Make a RIFT ↗</button>
+</header>
+<main>
+<section class="view active" id="home">
+ <div class="hero">
+  <div><div class="eyebrow">✦ A different side of the internet</div><h1>The internet<br>has another <span class="gradient">side.</span></h1><p class="lead">Questions can be more than text on a screen. Create your own Rifts, give them a style, and see where other people's answers take them.</p><div class="row"><button class="primary" onclick="show('daily')">Explore today's RIFT ↗</button><button class="ghost" onclick="show('create')">Make a RIFT</button></div></div>
+  <div class="preview"><small>COMMUNITY RIFT / PREVIEW</small><h2>If you could wake up anywhere tomorrow, where would it be?</h2><div class="option">Somewhere I've never been ↗</div><div class="option">A city that never sleeps</div><div class="option">Somewhere completely quiet</div><p class="small muted">✧ YOUR QUESTION. YOUR RULES.</p></div>
+ </div>
+ <div class="section-title"><div><div class="eyebrow">ONE QUESTION. EVERYONE.</div><h2>Daily RIFT</h2><div class="muted">One official question. Find an answer that stands out.</div></div><button class="ghost" onclick="show('daily')">Open Daily ↗</button></div>
+ <div class="dailybox"><div><span class="tag">OFFICIAL RIFT</span><h3>Think differently. Answer originally.</h3><p class="muted">A shared daily question for the whole community. Valid uncommon answers earn higher rarity scores.</p><button class="primary" onclick="show('daily')">Answer today's question</button></div><div class="card"><div class="eyebrow">TODAY'S QUESTION · DEMO</div><div class="question">What's something small that can instantly make a day better?</div><div class="muted small">Demo question — scoring is not connected yet.</div></div></div>
+</section>
+<section class="view" id="daily">
+ <div class="eyebrow">OFFICIAL RIFT · DAILY CHALLENGE</div><h1 style="font-size:clamp(38px,6vw,60px)">Today's <span class="gradient">RIFT.</span></h1>
+ <div class="dailybox"><div><span class="tag">DEMO DAILY QUESTION</span><div class="question">What's something small that can instantly make a day better?</div><p class="muted">Everyone gets the same question. In the full version, uncommon valid answers will earn higher rarity scores.</p></div><div><label for="dailyAnswer">Your answer</label><textarea id="dailyAnswer" class="field" placeholder="Your answer..."></textarea><button class="primary" style="margin-top:12px" onclick="submitDaily()">Submit demo answer ↗</button><div id="dailyFeedback" class="answer-result"></div><p class="notice">This demo stores your answer only in this browser. No global leaderboard or account system is connected.</p></div></div>
+</section>
+<section class="view" id="explore">
+ <div class="eyebrow">FIND YOUR NEXT RABBIT HOLE</div><h1 style="font-size:clamp(38px,6vw,60px)">Explore <span class="gradient">Rifts.</span></h1><p class="muted">Community creations will appear here. Try the sample Rifts or create your own.</p>
+ <div id="exploreList" class="grid"></div>
+</section>
+<section class="view" id="create">
+ <div class="eyebrow">RIFT CREATOR STUDIO · V1</div><h1 style="font-size:clamp(38px,6vw,60px)">Make it <span class="gradient">yours.</span></h1><p class="muted">Create a question card, choose its look and set a keyword reaction.</p>
+ <div class="creator-layout">
+  <div class="card">
+   <label for="qTitle">Your question</label><textarea id="qTitle" class="field" placeholder="Ask something people will want to answer..." oninput="updatePreview()"></textarea>
+   <div class="formgrid"><div><label for="creatorName">Creator name</label><input id="creatorName" class="field" placeholder="Your display name" oninput="updatePreview()"></div><div><label for="cardColor">Card colour</label><select id="cardColor" class="field" onchange="updatePreview()"><option value="violet">Rift purple</option><option value="pink">Neon rose</option><option value="mint">Glitch mint</option><option value="blue">Electric blue</option></select></div></div>
+   <label for="answerType">Answer style</label><select id="answerType" class="field"><option>Open text</option><option>Multiple choice (preview only)</option><option>This or that (preview only)</option></select>
+   <label for="keyword">Reaction keyword</label><input id="keyword" class="field" placeholder="e.g. Japan" oninput="updatePreview()">
+   <label for="reaction">When an answer contains that keyword, show...</label><input id="reaction" class="field" placeholder="e.g. You found your next adventure!" oninput="updatePreview()">
+   <button class="primary" style="margin-top:18px" onclick="publishRift()">Publish to my Rifts ↗</button>
+   <p class="notice">This first build saves Rifts locally in this browser. Publishing to a shared public feed needs a backend and hosting.</p>
+  </div>
+  <div class="preview-live"><div class="eyebrow">LIVE PREVIEW</div><div id="liveCard" class="rift-preview" style="margin-top:10px"><div class="small">COMMUNITY RIFT · DRAFT</div><h2 id="liveQuestion">Your question will appear here...</h2><div class="sample-answer">Type an answer to preview its reaction</div><input id="testAnswer" class="field" placeholder="Test an answer..." oninput="testReaction()" style="margin-top:10px"><div id="reactionResult" class="answer-result"></div><div class="small muted" style="margin-top:14px">MADE IN RIFT CREATOR STUDIO</div></div></div>
+ </div>
+</section>
+<section class="view" id="profile">
+ <div class="eyebrow">YOUR CREATIONS</div><h1 style="font-size:clamp(38px,6vw,60px)">My <span class="gradient">Rifts.</span></h1><p class="muted">Rifts you've created on this browser.</p><div id="myRifts"></div>
+</section>
+</main>
+<div class="footer"><span>✧ RIFT — The internet has another side.</span><span>Early prototype · V1 · Local demo</span></div>
+</div>
+<script>
+const sampleRifts=[
+ {id:'s1',q:'If you could add one new colour to the world, what would it look like?',creator:'RIFT team',color:'violet',keyword:'blue',reaction:'A classic choice — but what kind of blue?'},
+ {id:'s2',q:'Which fictional place would you visit for one afternoon?',creator:'Community pick',color:'pink',keyword:'Hogwarts',reaction:'Pack your books. Your letter has arrived.'},
+ {id:'s3',q:'What everyday object deserves way more appreciation?',creator:'Community pick',color:'mint',keyword:'window',reaction:'A little perspective changes everything.'}
+];
+const colors={violet:['#2c2043','#b18cff'],pink:['#402036','#f08acb'],mint:['#183a35','#8ce6cf'],blue:['#1b2d49','#85baff']};
+function show(name){document.querySelectorAll('.view').forEach(v=>v.classList.toggle('active',v.id===name));document.querySelectorAll('.nav button').forEach(b=>b.classList.toggle('active',b.dataset.view===name));if(name==='explore')renderExplore();if(name==='profile')renderMine();window.scrollTo({top:0,behavior:'smooth'})}
+document.querySelectorAll('[data-view]').forEach(b=>b.addEventListener('click',()=>show(b.dataset.view)));
+function getMine(){try{return JSON.parse(localStorage.getItem('riftMine')||'[]')}catch(e){return []}}
+function setMine(a){localStorage.setItem('riftMine',JSON.stringify(a))}
+function cardMarkup(r){let c=colors[r.color]||colors.violet;return `<article class="card rift-item"><div class="rift-preview" style="background:linear-gradient(145deg,${c[0]},#111019);border-color:${c[1]}"><span class="tag">COMMUNITY RIFT</span><h3>${escapeHtml(r.q)}</h3><div class="small muted">BY ${escapeHtml(r.creator||'RIFT CREATOR')}</div></div><p>Answer this question and see what others think.</p></article>`}
+function escapeHtml(s){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+function renderExplore(){let all=[...getMine(),...sampleRifts];document.getElementById('exploreList').innerHTML=all.map(cardMarkup).join('')||'<div class="empty">No Rifts yet. Create the first one.</div>'}
+function renderMine(){let all=getMine();document.getElementById('myRifts').innerHTML=all.length?all.map(cardMarkup).join(''):'<div class="empty">You have not created a RIFT yet.<br><button class="primary" style="margin-top:15px" onclick="show(\'create\')">Create your first RIFT</button></div>'}
+function updatePreview(){let q=document.getElementById('qTitle').value.trim();document.getElementById('liveQuestion').textContent=q||'Your question will appear here...';let c=colors[document.getElementById('cardColor').value];document.getElementById('liveCard').style.background=`linear-gradient(145deg,${c[0]},#111019)`;document.getElementById('liveCard').style.borderColor=c[1]}
+function testReaction(){let key=document.getElementById('keyword').value.trim().toLowerCase(),ans=document.getElementById('testAnswer').value.toLowerCase(),msg=document.getElementById('reaction').value.trim(),box=document.getElementById('reactionResult');if(key&&ans.includes(key)&&msg){box.textContent=msg;box.style.display='block'}else{box.style.display='none'}}
+function publishRift(){let q=document.getElementById('qTitle').value.trim();if(q.length<5){alert('Add a question first (at least 5 characters).');return}let r={id:Date.now().toString(),q,creator:document.getElementById('creatorName').value.trim()||'RIFT creator',color:document.getElementById('cardColor').value,keyword:document.getElementById('keyword').value.trim(),reaction:document.getElementById('reaction').value.trim()};let all=getMine();all.unshift(r);setMine(all);document.getElementById('qTitle').value='';document.getElementById('keyword').value='';document.getElementById('reaction').value='';document.getElementById('testAnswer').value='';updatePreview();alert('Your RIFT has been saved in this browser!');show('profile')}
+function submitDaily(){let v=document.getElementById('dailyAnswer').value.trim(),box=document.getElementById('dailyFeedback');if(!v){box.textContent='Write an answer before submitting.';box.style.display='block';return}localStorage.setItem('riftDailyDemo',v);box.textContent='Demo answer saved in this browser. The global rarity leaderboard will come in a later version.';box.style.display='block'}
+renderExplore();updatePreview();
+</script>
+</body></html>
